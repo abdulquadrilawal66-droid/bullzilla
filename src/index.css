@@ -1,0 +1,271 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Antonio", "Barlow Condensed", sans-serif;
+  --font-condensed: "Barlow Condensed", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-bz-black: #060806;
+  --color-bz-surface: #0b0e0b;
+  --color-bz-panel: #101410;
+  --color-bz-lime: #76ff03;
+  --color-bz-lime-dim: #4ea800;
+  --color-bz-ivory: #f2f4f0;
+  --color-bz-muted: #98a194;
+  --color-bz-steel: #c5ccc1;
+}
+
+@layer base {
+  html {
+    background-color: #060806;
+    color: #f2f4f0;
+    font-family: var(--font-sans);
+    scroll-padding-top: 76px;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #060806;
+    background-image:
+      radial-gradient(circle at 50% 0%, rgba(118, 255, 3, 0.045) 0%, transparent 48%),
+      linear-gradient(180deg, #060806 0%, #080a08 50%, #050705 100%);
+  }
+}
+
+/* Subtle tactical grid texture for industrial dossier feel */
+.dossier-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Restrained horizontal scanline film texture */
+.scanline-subtle {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.015) 0px,
+    rgba(255, 255, 255, 0.015) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+
+/* Primary button electric-green sweep on hover */
+.btn-sweep {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.btn-sweep::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.42) 48%,
+    rgba(185, 255, 110, 0.25) 54%,
+    transparent 78%
+  );
+  transform: translateX(-130%) skewX(-18deg);
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.btn-sweep:hover::before {
+  transform: translateX(130%) skewX(-18deg);
+}
+
+/* Metallic sheen sweep for championship belt & portrait */
+@keyframes bz-sheen-sweep {
+  0%,
+  72% {
+    transform: translateX(-140%) skewX(-20deg);
+    opacity: 0;
+  }
+  78% {
+    opacity: 0.45;
+  }
+  96% {
+    transform: translateX(160%) skewX(-20deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(160%) skewX(-20deg);
+    opacity: 0;
+  }
+}
+
+.metallic-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 25%,
+    rgba(220, 255, 185, 0.14) 48%,
+    rgba(118, 255, 3, 0.2) 52%,
+    transparent 72%
+  );
+  animation: bz-sheen-sweep 7.5s ease-in-out infinite;
+}
+
+/* Restrained breathing idle for hero mascot */
+@keyframes bz-hero-breathe {
+  0%,
+  100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-6px) scale(1.012);
+  }
+}
+
+.hero-breathe {
+  animation: bz-hero-breathe 5.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Subtle energy pulse around silhouette or eyes */
+@keyframes bz-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.48;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+.glow-pulse {
+  animation: bz-glow-pulse 4.4s ease-in-out infinite;
+  will-change: opacity, transform;
+}
+
+@keyframes bz-eye-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.78;
+  }
+}
+
+.eye-pulse {
+  animation: bz-eye-pulse 3.6s ease-in-out infinite;
+  will-change: opacity;
+}
+
+@keyframes bz-border-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(118, 255, 3, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 16px 2px rgba(118, 255, 3, 0.42);
+  }
+}
+
+.marker-pulse {
+  animation: bz-border-pulse 3.2s ease-in-out infinite;
+}
+
+/* Subtle diagonal green sheen across About portrait */
+@keyframes bz-portrait-sweep {
+  0%,
+  65% {
+    transform: translateX(-125%) skewX(-16deg);
+    opacity: 0;
+  }
+  75% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(145%) skewX(-16deg);
+    opacity: 0;
+  }
+}
+
+.portrait-sweep::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    112deg,
+    transparent 35%,
+    rgba(118, 255, 3, 0.16) 50%,
+    transparent 65%
+  );
+  animation: bz-portrait-sweep 8.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Seamless heavyweight arena marquee ticker */
+@keyframes bz-marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes bz-marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.marquee-track-left {
+  animation: bz-marquee-left 26s linear infinite;
+  will-change: transform;
+}
+
+.marquee-track-right {
+  animation: bz-marquee-right 34s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrap:hover .marquee-track-left,
+.marquee-wrap:hover .marquee-track-right,
+.crossed-marquee-wrap:hover .marquee-track-left,
+.crossed-marquee-wrap:hover .marquee-track-right {
+  animation-play-state: paused;
+}
+
+/* Ensure crisp focus rings for accessibility */
+:focus-visible {
+  outline: 2px solid #76ff03;
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  .hero-breathe,
+  .glow-pulse,
+  .eye-pulse,
+  .marker-pulse,
+  .metallic-sheen::after,
+  .portrait-sweep::after,
+  .marquee-track-left,
+  .marquee-track-right {
+    animation: none !important;
+  }
+  .btn-sweep::before {
+    transition: none !important;
+  }
+  html {
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "BULLZILLA — The Heavyweight Division",
+  "description": "Official fighter dossier and championship hub for $BULLZILLA on BNB Chain. No surrender. No backing down.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
