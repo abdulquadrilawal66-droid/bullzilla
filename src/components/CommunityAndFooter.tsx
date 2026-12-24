@@ -173,7 +173,7 @@ export function CommunityAndFooter({ onNotify }: CommunityAndFooterProps) {
             className="inline-flex items-center gap-2.5 group"
             aria-label="Back to top"
           >
-            <BullzillaLogoMark className="h-5 w-6 opacity-90 transition-opacity group-hover:opacity-100" />
+            <BullzillaLogoMark className="h-10 w-10 opacity-95 transition-opacity group-hover:opacity-100 shrink-0" />
             <span className="font-display text-3xl sm:text-4xl font-bold uppercase tracking-[0.06em] text-[#f2f4f0] leading-none">
               BULLZILLA
             </span>

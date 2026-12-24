@@ -38,7 +38,7 @@ export function Navbar() {
           className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 group"
           aria-label="Bullzilla home"
         >
-          <BullzillaLogoMark className="h-5 w-6 transition-transform duration-200 group-hover:scale-105" />
+          <BullzillaLogoMark className="h-9 w-9 transition-transform duration-200 group-hover:scale-105 shrink-0" />
           <span className="font-display text-2xl font-bold uppercase tracking-[0.04em] text-[#76ff03] leading-none">
             BULLZILLA
           </span>

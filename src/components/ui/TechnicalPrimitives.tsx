@@ -2,29 +2,15 @@ import { useState, type ReactNode } from 'react';
 import { Check, Copy } from 'lucide-react';
 import { CONTRACT_ADDRESS } from '../../data/bullzilla';
 
-/** Crisp geometric crown-bull insignia inspired by the reference mark */
-export function BullzillaLogoMark({ className = 'h-6 w-6' }: { className?: string }) {
+/** Official Bullzilla brand logo badge */
+export function BullzillaLogoMark({ className = 'h-8 w-8' }: { className?: string }) {
   return (
-    <svg
-      viewBox="0 0 32 24"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={className}
-      aria-hidden="true"
-    >
-      <path
-        d="M2 5L9 13L16 3L23 13L30 5L26 20H6L2 5Z"
-        stroke="#76ff03"
-        strokeWidth="2.4"
-        strokeLinejoin="miter"
-      />
-      <path
-        d="M11 16H21"
-        stroke="#76ff03"
-        strokeWidth="2"
-        strokeLinecap="square"
-      />
-    </svg>
+    <img
+      src="/assets/aistudio/image_3ef8a85e.png"
+      alt="Bullzilla logo"
+      referrerPolicy="no-referrer"
+      className={`object-cover rounded-sm border border-[#76ff03]/45 bg-[#060806] shadow-[0_0_14px_rgba(118,255,3,0.18)] ${className}`}
+    />
   );
 }
 

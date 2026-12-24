@@ -100,7 +100,7 @@ export function IntroSequence({ onComplete }: IntroSequenceProps) {
       {/* Centered broadcast graphic */}
       <div className="intro-content relative z-10 flex flex-col items-center justify-center gap-4 px-6 text-center">
         <div className="intro-insignia opacity-0">
-          <BullzillaLogoMark className="h-12 w-16" />
+          <BullzillaLogoMark className="h-24 w-24 sm:h-28 sm:w-28" />
         </div>
 
         <div className="intro-wordmark flex flex-col items-center gap-1 opacity-0">
