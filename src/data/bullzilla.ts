@@ -3,6 +3,7 @@ export const CONTRACT_ADDRESS = '0xd1B01903975C607E912a4c9b22cAf0b80D997777';
 export const SOCIAL_LINKS = {
   xHandle: '@Bullzillabnb',
   xUrl: 'https://x.com/Bullzillabnb',
+  telegramUrl: 'https://t.me/BullZillaBNB',
   pancakeSwapUrl: `https://pancakeswap.finance/swap?outputCurrency=${CONTRACT_ADDRESS}&chain=bsc`,
   bscScanUrl: `https://bscscan.com/token/${CONTRACT_ADDRESS}`,
   dexScreenerUrl: `https://dexscreener.com/bsc/${CONTRACT_ADDRESS}`,

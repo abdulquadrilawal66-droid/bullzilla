@@ -154,7 +154,7 @@ export function CommunityAndFooter({ onNotify }: CommunityAndFooterProps) {
             </a>
 
             <a
-              href={SOCIAL_LINKS.xUrl}
+              href={SOCIAL_LINKS.telegramUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-sweep inline-flex items-center justify-center bg-[#76ff03] px-9 py-3.5 font-condensed text-base sm:text-lg font-bold uppercase tracking-[0.14em] text-[#050705] shadow-[0_0_24px_rgba(118,255,3,0.22)] transition-all duration-150 hover:bg-[#8cff26] hover:shadow-[0_0_32px_rgba(118,255,3,0.36)]"
@@ -200,6 +200,17 @@ export function CommunityAndFooter({ onNotify }: CommunityAndFooterProps) {
               className="text-[#76ff03] transition-colors hover:text-[#a2ff52]"
             >
               X
+            </a>
+            <span className="text-white/25" aria-hidden="true">
+              ·
+            </span>
+            <a
+              href={SOCIAL_LINKS.telegramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#76ff03] transition-colors hover:text-[#a2ff52]"
+            >
+              Telegram
             </a>
             <span className="text-white/25" aria-hidden="true">
               ·

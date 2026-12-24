@@ -223,7 +223,7 @@ export function HeroSection({ ready, onNotify }: HeroSectionProps) {
                 Buy $BULLZILLA
               </a>
               <a
-                href={SOCIAL_LINKS.xUrl}
+                href={SOCIAL_LINKS.telegramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center border border-white/25 bg-[#0c0f0c]/85 px-6 py-3 font-condensed text-base font-bold uppercase tracking-[0.12em] text-[#f2f4f0] transition-all duration-150 hover:border-[#76ff03] hover:text-[#76ff03] whitespace-nowrap"
